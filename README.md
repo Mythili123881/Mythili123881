@@ -1,16 +1,41 @@
-## Hi there 👋
+Hi, I'm Mythili S! 👋
 
-<!--
-**Mythili123881/Mythili123881** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech Artificial Intelligence and Data Science Student
 
-Here are some ideas to get you started:
+🤖 Aspiring AI/ML Engineer | Python Developer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+👩‍💻 About Me
+
+- Passionate about Artificial Intelligence and Machine Learning.
+- Interested in Generative AI and Large Language Models.
+- Building real-world AI-powered applications.
+- Always eager to learn new technologies.
+
+🛠️ Technical Skills
+
+- Python
+- HTML
+- CSS
+- JavaScript
+- SQL
+- Machine Learning
+- Deep Learning
+- Generative AI
+
+🚀 Projects
+
+1. Smart Expense Analyser
+2. Smart Attendance System
+3. EduGenie – AI Learning Assistant
+4. AI Disaster Rescue Robot
+
+🎯 Career Goal
+
+To become a skilled AI/ML Engineer and develop innovative solutions using Artificial Intelligence.
+
+🌐 Connect With Me
+
+- GitHub: https://github.com/Mythili123881
+- LinkedIn: Add your LinkedIn URL
+
+Keep Learning. Keep Building. Keep Growing! 🚀

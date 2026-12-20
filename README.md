@@ -36,6 +36,6 @@ To become a skilled AI/ML Engineer and develop innovative solutions using Artifi
 🌐 Connect With Me
 
 - GitHub: https://github.com/Mythili123881
-- LinkedIn: Add your LinkedIn URL
+- LinkedIn: https://www.linkedin.com/in/mythilideveloper0602
 
 Keep Learning. Keep Building. Keep Growing! 🚀
